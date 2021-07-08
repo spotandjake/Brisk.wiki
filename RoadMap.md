@@ -6,6 +6,7 @@
   + [x] determine function variables and closures
   + [x] determine function flags
 + [ ] Write a module linking pass
++ [ ] change the grammar for imports to support names imports
 + [ ] perform macro running phase
 + [ ] Write a type checking pass
 + [ ] Write a validity check pass
