@@ -2,4 +2,4 @@
 ***
 
 Determine all linked modules and put them into an array in order
-put all content into a block
+put all content into a block which uses a closure to pass out the values
