@@ -6,6 +6,9 @@
   + [x] determine function variables and closures
   + [x] determine function flags
 + [ ] Write a module linking pass
+  + [x] determine what needs to be linked
+  + [x] determine how linker will inject code
+  + [ ] determine how to deal with modules that require other modules
   + [ ] write main linker
   + [ ] ensure no cyclic dependency
 + [ ] change the grammar for imports to support names imports
