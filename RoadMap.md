@@ -28,7 +28,6 @@
 + [ ] perform a phase for gc instruction insertion
 + [ ] write a compiler phase
 + [ ] Add in functions that correspond to wasm instructions
-+ [ ] rewrite optimizer much more efficently
 + [ ] write a parser
 # Phase 2: Making the Language Easy to use
 ***
