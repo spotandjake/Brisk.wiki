@@ -38,9 +38,11 @@
     + [ ] Subtraction
     + [ ] Division
     + [ ] Multiplication
-# Phase 3
+# Phase 3: We Have Been Succesful
 ***
 
 + [ ] Write A Lexer in Brisk
 + [ ] Write A Parser in Brisk
-+ [ ] Write Briks in Brisk
++ [ ] Port the rest of Brisk from ts to js
+  + [ ] write all other passes, basically just changing syntax and optimizing
+  + [ ] write a new compiler that does not depend on binaryen: probably the hardest part to do well.
