@@ -18,6 +18,7 @@
 + [ ] write a basic unit testing library
   + [ ] write unit tests for lexer output
   + [ ] write unit tests for parser output
+  + [ ] write unit tests for module linking output
   + [ ] write unit tests for type checker output
   + [ ] write unit tests for all intermediate phases
   + [ ] write unit tests for compiler output
