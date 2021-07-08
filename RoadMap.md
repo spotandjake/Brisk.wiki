@@ -15,6 +15,12 @@
   + [ ] perform constant propagation
   + [ ] perform dead code removal
 + [ ] Replace commander in cli with a custom solution
++ [ ] write a basic unit testing library
+  + [ ] write unit tests for lexer output
+  + [ ] write unit tests for parser output
+  + [ ] write unit tests for type checker output
+  + [ ] write unit tests for all intermediate phases
+  + [ ] write unit tests for compiler output
 + [ ] perform a phase for gc instruction insertion
 + [ ] write a compiler phase
 + [ ] Add in functions that correspond to wasm instructions
