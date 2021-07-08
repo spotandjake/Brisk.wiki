@@ -8,8 +8,6 @@
 + [ ] Write a module linking pass
   + [ ] write main linker
   + [ ] ensure no cyclic dependency
-+ [ ] add destructuring
-+ [ ] add objects
 + [ ] change the grammar for imports to support names imports
 + [ ] perform macro running phase
 + [ ] Write a type checking pass
