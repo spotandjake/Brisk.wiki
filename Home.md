@@ -1,3 +1,15 @@
+<p align="center">
+  <a href="https://github.com/spotandjake/Brisk">
+    <img src="https://img.shields.io/github/repo-size/spotandjake/Brisk?color=%2350E6FF" alt="">
+  </a>
+  <a href="https://choosealicense.com/licenses/apache-2.0//">
+    <img src="https://img.shields.io/github/license/spotandjake/Brisk?color=%2350E6FF&style=flat-square" alt="License: Apache 2.0">
+  </a>
+  <a href="https://github.com/spotandjake/Brisk">
+    <img alt="Brisk Version" src="https://img.shields.io/github/package-json/v/spotandjake/Brisk?color=%2350E6FF&style=flat-square">
+  </a>
+</p>
+
 # Description
 ***
 
@@ -11,6 +23,16 @@ Compile to web assembly easily, have a minimal number of keywords and functions 
 
 Brisk is a super basic easy to use, and easy to extend the language with only the bare minimum set in stone.
 
+# Getting started
+***
+
+```
+git clone https://github.com/spotandjake/Brisk
+cd Brisk
+yarn install
+yarn lint
+yarn build
+```
 # Yarn Instructions
 ***
 Compiling a Brisk Program
