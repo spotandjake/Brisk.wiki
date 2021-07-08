@@ -1,3 +1,4 @@
+# Phase 1: Minimal Viable Product
 + [x] Write a Lexer
 + [x] Write A Grammer
 + [x] Determine which parser i would like to do
@@ -18,10 +19,16 @@
 + [ ] write a compiler phase
 + [ ] Add in functions that correspond to wasm instructions
 + [ ] write a parser
-# Phase 2
-========
+# Phase 2: Making the Language Easy to use
+***
+
 + [ ] Write A runtime in Brisk
+  + [ ] Write memory management
+  + [ ] write garbage collection
 + [ ] Write A standard library
+  + [ ] wagi calls
+  + [ ] io
+  + [ ] Print funcion
   + [ ] Control flow
     + [ ] if macro
     + [ ] for macro
@@ -32,7 +39,8 @@
     + [ ] Division
     + [ ] Multiplication
 # Phase 3
-========
+***
+
 + [ ] Write A Lexer in Brisk
 + [ ] Write A Parser in Brisk
 + [ ] Write Briks in Brisk
