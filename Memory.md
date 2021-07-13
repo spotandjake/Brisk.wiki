@@ -2,7 +2,7 @@
 ***
 ## Process
 + Store
-  + 
+  + Malloc
 + Read
 ## Type Id
 ***
@@ -12,6 +12,7 @@
 + String: 4
 + Number: 5
 + Array: 6
++ Parameters: 7
 ## Layout
 ***
 
@@ -61,6 +62,12 @@ interface String {
 ```
 ```ts
 interface Array {
+  CommonHeader: CommonHeader[];
+  mem_ptr: [length];
+}
+```
+```ts
+interface Parameter {
   CommonHeader: CommonHeader[];
   mem_ptr: [length];
 }
