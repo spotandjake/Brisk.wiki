@@ -16,19 +16,14 @@
 ## Layout
 ***
 
-```ts
-interface Memory {
-  pointer: i32;
-  memory: CommonHeader[];
-}
 ```
 ## Data Header
 ***
 
 ```ts
 interface CommonHeader {
-  rtId:   i32;
   rtSize: i32;
+  rtId:   i32;
   // Payload starts here
 }
 ```
