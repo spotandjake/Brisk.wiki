@@ -23,6 +23,7 @@
 ```ts
 interface CommonHeader {
   rtSize: i32;
+  refs:   i32; //reference count for gc
   rtId:   i32;
   // Payload starts here
 }
