@@ -30,7 +30,7 @@
   + [ ] write unit tests for all intermediate phases
   + [ ] write unit tests for compiler output
 + [ ] perform a phase for gc instruction insertion
-+ [ ] write a compiler phase
++ [x] write a compiler phase
 + [ ] Add in functions that correspond to wasm instructions
 + [ ] write a parser
 # Phase 2: Making the Language Easy to use
