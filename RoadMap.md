@@ -30,7 +30,19 @@
   + [ ] write unit tests for all intermediate phases
   + [ ] write unit tests for compiler output
 + [ ] perform a phase for gc instruction insertion
-+ [x] write a compiler phase
++ [ ] write a compiler phase
+  + [ ] add support for 64 bit pointers
+  + [x] wasm imports
+  + [x] strings
+  + [ ] wasm datatypes, i32, i64.
+  + [ ] Numbers
+    + [x] negatives
+    + [x] positives
+    + [ ] floats
+    + [ ] 64 bit numbers
+  + [ ] Closures
+    + [x] implement closures
+    + [ ] allow closures to reference the function they are assigned too.
 + [ ] Add in functions that correspond to wasm instructions
 + [ ] write a parser
 # Phase 2: Making the Language Easy to use
@@ -40,13 +52,20 @@
   + [ ] Write memory management
   + [ ] write garbage collection
 + [ ] Write A standard library
+  + [ ] memory access
+    + [ ] `memory.load(ptr: i32, offset: i32) -> i32`;
+    + [ ] `memory.load(ptr: i32, offset: i32, data: i32) -> Void`;
   + [ ] wagi calls
   + [ ] io
-  + [ ] Print funcion
+  + [ ] process
+    + [ ] `process.args() -> String[]`
+  + [ ] Print function
+    + [ ] println
+    + [ ] print
   + [ ] Control flow
-    + [ ] if macro
-    + [ ] for macro
-    + [ ] while macro
+    + [ ] if `if(condition: boolean, ifTrue: Function, ifFalse: Function) -> Void`
+    + [ ] loop`loop(body: () -> boolean) -> Void`
+      + When you return true the loop will continue otherwise returning false will cause a break
   + [ ] Math
     + [ ] Addition
     + [ ] Subtraction
@@ -58,5 +77,5 @@
 + [ ] Write A Lexer in Brisk
 + [ ] Write A Parser in Brisk
 + [ ] Port the rest of Brisk from ts to js
-  + [ ] write all other passes, basically just changing syntax and optimizing
+  + [ ] write all other passes, basically just changing the syntax and optimizing
   + [ ] write a new compiler that does not depend on binaryen: probably the hardest part to do well.
