@@ -55,6 +55,13 @@ interface String {
 }
 ```
 ```ts
+interface Number {
+  CommonHeader: CommonHeader[];
+  boxedType: i32; // i32 = 1, i64 = 2, f32 = 3, f64 = 4
+  value: (i32|i64|f32|f64);
+}
+```
+```ts
 interface Array {
   CommonHeader: CommonHeader[];
   mem_ptr: [length];
