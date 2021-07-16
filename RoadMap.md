@@ -39,7 +39,9 @@
     + [x] negatives
     + [x] positives
     + [x] floats
-    + [ ] 64 bit numbers
+    + [x] 64 bit numbers
+    + [ ] Rationals
+    + [ ] Arbitrary precision integers
   + [ ] Closures
     + [x] implement closures
     + [ ] allow closures to reference the function they are assigned too.
