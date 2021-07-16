@@ -38,7 +38,7 @@
   + [ ] Numbers
     + [x] negatives
     + [x] positives
-    + [ ] floats
+    + [x] floats
     + [ ] 64 bit numbers
   + [ ] Closures
     + [x] implement closures
