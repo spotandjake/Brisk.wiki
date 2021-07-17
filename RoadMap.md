@@ -6,14 +6,16 @@
   + [x] determine function variables and closures
   + [x] determine function flags
 + [ ] Write a module linking pass
-  + [x] determine what needs to be linked
-  + [x] determine how linker will inject code
+  + [ ] determine what needs to be linked
+  + [ ] determine how linker will inject code
   + [ ] determine how to deal with modules that require other modules
   + [ ] write main linker
   + [ ] ensure no cyclic dependency
 + [ ] change the grammar for imports to support names imports
 + [ ] perform macro running phase
 + [ ] Write a type checking pass
+  + [x] Implement a basic type checker
+  + [ ] add type checking of function calls.
 + [ ] Write a validity check pass
 + [ ] write an optimization pass
   + [x] Remove Comments from parsetree
