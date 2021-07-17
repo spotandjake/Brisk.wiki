@@ -42,9 +42,9 @@
     + [x] 64 bit numbers
     + [ ] Rationals
     + [ ] Arbitrary precision integers
-  + [ ] Closures
+  + [x] Closures
     + [x] implement closures
-    + [ ] allow closures to reference the function they are assigned too.
+    + [x] allow closures to reference the function they are assigned too.
 + [ ] Add in functions that correspond to wasm instructions
 + [ ] write a parser
 # Phase 2: Making the Language Easy to use
