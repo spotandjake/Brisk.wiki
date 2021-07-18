@@ -22,7 +22,8 @@
   + [ ] Remove Compiler Flags From parsetree
   + [ ] perform constant propagation
   + [ ] perform dead code removal
-+ [ ] Replace commander in cli with a custom solution
+  + [ ] call known functions directly
++ [x] Replace commander in cli with a custom solution
 + [ ] Unit Tests
   + [x] write a basic unit testing library
   + [x] write unit tests for lexer output
@@ -37,6 +38,8 @@
   + [x] wasm imports
   + [x] strings
   + [ ] wasm datatypes, i32, i64.
+    + [x] add basic support for wasm datatypes
+    + [ ] add a way to specify that the datatypes are wasm in function call parameters
   + [ ] Numbers
     + [x] negatives
     + [x] positives
