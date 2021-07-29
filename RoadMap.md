@@ -86,3 +86,10 @@
 + [ ] Port the rest of Brisk from ts to js
   + [ ] write all other passes, basically just changing the syntax and optimizing
   + [ ] write a new compiler that does not depend on binaryen: probably the hardest part to do well.
+
+
+========
++ [ ] Version 1: Determine what needs to be done and get everything working
++ [ ] Version 2: Rewrite Version 1, this is good because it means things are more organized because I understand what I need at which point instead of snaking stuff through
++ [ ] Version 3: Remove Binaryen
++ [ ] Version 4: Rewrite in itself
