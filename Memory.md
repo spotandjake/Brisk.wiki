@@ -33,6 +33,7 @@ interface CommonHeader {
 interface Function {
   CommonHeader: CommonHeader[];
   index: i32[];
+  moduleId: i32[];
   closure: i32[];
 }
 ```
